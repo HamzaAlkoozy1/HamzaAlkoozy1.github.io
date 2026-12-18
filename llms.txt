@@ -1,0 +1,25 @@
+# Hamza Alkoozy
+
+> I am a backend-focused full stack developer with 6+ years of experience in PHP, Laravel, MongoDB, SQL and React. Today I build and maintain a high-volume, multi-brand platform for wallets, payments, rewards and marketing automation.
+
+## Profile
+
+- [Full profile in Markdown](https://hamzaalkoozy1.github.io/profile.md): experience, key projects, skills, AI engineering
+- [Portfolio page](https://hamzaalkoozy1.github.io/): the same content as a web page
+
+## Contact
+
+- Email: hamza.alkoozy@outlook.com
+- LinkedIn: https://www.linkedin.com/in/hamza-alkoozy-05603b126
+
+## Posts
+
+- [72 alerts in one day. One query with no finish line.](https://hamzaalkoozy1.github.io/posts/72-alerts-in-one-day-one-query-with.md): 🚨 72 alerts in one day, and every site we run hit the database time limit. The culprit was one innocent-looking query, and the real fix was to make MongoDB stop early, not to make it search less 👇
+- [Never paid? Stop asking the database twice](https://hamzaalkoozy1.github.io/posts/never-paid-stop-asking-the-database-twice.md): 🔍 Our "never deposited" rule asked MongoDB one huge "not in" question, then read every page of users a second time. One flip of the question fixed both, and a test now counts the queries to prove it 👇
+- [A date helper quietly moved time by 3 hours](https://hamzaalkoozy1.github.io/posts/a-date-helper-quietly-moved-time-by-3.md): ⏰ One small date helper silently moved a moment in time by 3 hours. No error, no crash, no warning. Just a "last N hours" check that was quietly looking at the wrong window 👇
+- [The save that said "done" and wrote nothing](https://hamzaalkoozy1.github.io/posts/the-save-that-said-done-and-wrote-nothing.md): 💸 After an upgrade, a money field stopped saving and threw no error and wrote no log line. The cause was one innocent == that thought 283.28 and 284 were the same number 👇
+- [One tiny loop. 64 CPU cores at 100%.](https://hamzaalkoozy1.github.io/posts/one-loop-64-cores.md): 🔥 One tiny loop kept all 64 CPU cores of a production server at 100%. The fix took a few lines: 21 seconds → 0.01. Then I went hunting for its cousins 👇
+
+## License
+
+- © 2026 Hamza Alkoozy. All rights reserved: https://hamzaalkoozy1.github.io/LICENSE.txt
